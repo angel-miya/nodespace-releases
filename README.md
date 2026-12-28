@@ -22,11 +22,11 @@ This is the official public distribution repository for **NodeSpace Desktop** (m
 
 ### The NodeSpace Workspace
 
-- **NodeSpace** — Schedules, rosters, attendance, requests, and production hubs
-- **NodeScan** — Fast QR & ID kiosk check-in and rehearsal hours tracking
-- **NodePOS** — Concessions point of sale and inventory
-- **NodePass** — Box office, ticketing, and live venue seating
-- **NodePatch** — Lighting, audio, and video signal patching
+- <img src=".github/mascots/nodespace.svg" width="18" height="18" align="absmiddle" /> **NodeSpace** — Schedules, rosters, attendance, requests, and production hubs
+- <img src=".github/mascots/nodescan.svg" width="18" height="18" align="absmiddle" /> **NodeScan** — Fast QR & ID kiosk check-in and rehearsal hours tracking
+- <img src=".github/mascots/nodepos.svg" width="18" height="18" align="absmiddle" /> **NodePOS** — Concessions point of sale and inventory
+- <img src=".github/mascots/nodepass.svg" width="18" height="18" align="absmiddle" /> **NodePass** — Box office, ticketing, and live venue seating
+- <img src=".github/mascots/nodepatch.svg" width="18" height="18" align="absmiddle" /> **NodePatch** — Lighting, audio, and video signal patching
 
 ### Download & Updates
 
