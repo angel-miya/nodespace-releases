@@ -38,6 +38,19 @@ Lighting, audio, and video signal patching
 - Grab the latest installer from the [Releases](https://github.com/angel-miya/nodespace-releases/releases/latest) page or [nodespace.app/download](https://nodespace.app/download).
 - Installed desktop apps check this repository automatically for seamless in-app updates.
 
+## Release Naming
+
+- `NS-R`   — Public Release
+- `NS-RU`  — Release Update / Hotfix
+- `NS-RC`  — Release Candidate (Pre-release)
+- `NS-T`   — Internal Test
+- `NS-D`   — Developer Update
+
+> [!IMPORTANT]
+> **Latest Release:**
+> NS-RU 1.3.1
+> Small hot fix patch and stability improvements.
+
 ---
 
 <div align="center">
