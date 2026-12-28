@@ -1,6 +1,12 @@
 <div align="center">
 
-# NodeSpace
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/nodespace-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/nodespace-logo-light.svg" />
+  <img alt="NodeSpace" src=".github/nodespace-logo-dark.svg" height="60" />
+</picture>
+
+<br />
 
 **All your theater management solutions in one app.**
 
@@ -14,7 +20,7 @@
 
 This is the official public distribution repository for **NodeSpace Desktop** (macOS & Windows), hosting signed installers and auto-updater manifests.
 
-### The NodeSpace Suite
+### The NodeSpace Workspace
 
 - **NodeSpace** — Schedules, rosters, attendance, requests, and production hubs
 - **NodeScan** — Fast QR & ID kiosk check-in and rehearsal hours tracking
